@@ -94,7 +94,9 @@ mod wins when two change the same file. Turned-on mods load when you press Play 
 game that's already running restarts so the change takes) and apply to both Mario
 Kart Wii and Retro Rewind. For Retro Rewind they're also laid out in its own
 `Patches` folder the way the Wheel Wizard PC tool does it, so mods built on its
-loose archive overrides (files like `Name.race.szs`) work too.
+loose archive overrides (files like `Name.race.szs`) work too. Classic Gecko
+code lists are out of scope; see [`docs/gecko-codes.md`](docs/gecko-codes.md)
+for the technical reasons and supported alternatives.
 
 **Rooms and Ranks.** Every public Retro WFC room, live: the track being raced,
 who's in it with their Miis and VR, the room's average VR and whether it's open.
